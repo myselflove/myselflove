@@ -27,7 +27,7 @@
 
 ## About Me
 
-I'm a **Computer Science engineer** based in **Greater Noida, India**, focused on **DevOps, Cloud, Platform Engineering, and DevSecOps**. I design multi-cloud infrastructure across **AWS (EKS)** and **Microsoft Azure (AKS)** using modular **Terraform**, pull-based **GitOps (Argo CD)**, policy-enforced security gates, and **human-gated AIOps** incident workflows.
+I'm a **Computer Science engineer** based in **Greater Noida, India**, focused on **DevOps, Cloud, Platform Engineering, and DevSecOps**. Previously a **DevOps &amp; Cloud Engineer Intern at ZeTheta Algorithms**, **Cloud Computing Intern with IBM SkillsBuild &times; CSRBOX**, and **Brain Research Consultant at WorldQuant Research (India)**, I design multi-cloud infrastructure across **AWS (EKS)** and **Microsoft Azure (AKS)** using modular **Terraform**, pull-based **GitOps (Argo CD)**, policy-enforced security gates, and **human-gated AIOps** incident workflows.
 
 Instead of stopping at toy configs, I build end-to-end systems with verifiable operational proof — from **real `OOMKilled` RCA and IAM/HMAC-gated PR remediation** in [SentinelOps](https://github.com/myselflove/sentinelops-platform) and **passwordless OIDC + Kyverno + MCP diagnostics** in [AegisKube](https://github.com/myselflove/AegisKube), to **zero-downtime Istio canary rollbacks** in [NovaPay](https://github.com/myselflove/novapay-zero-downtime-cicd) and **OPA-governed AWS cost reduction** in [LendFlow](https://github.com/myselflove/lendflow-finops-framework).
 
@@ -243,6 +243,44 @@ I document architectural trade-offs, operational runbooks, and verification arti
 | **Zero-Trust Kubernetes Guardrails** | [AegisKube Kyverno &amp; NetworkPolicies](https://github.com/myselflove/AegisKube/tree/main/k8s/security) · [Trade-Offs &amp; Troubleshooting Docs](https://github.com/myselflove/AegisKube/blob/main/TRADE-OFFS.md) |
 | **Zero-Downtime Releases &amp; Runbooks** | [NovaPay Deployment &amp; Incident Playbooks](https://github.com/myselflove/novapay-zero-downtime-cicd/tree/main/runbooks) · [Test, OPA &amp; Trivy Evidence](https://github.com/myselflove/novapay-zero-downtime-cicd/tree/main/evidence/test-results) |
 | **FinOps Policy-as-Code &amp; Cost Model** | [LendFlow OPA Rego &amp; Karpenter Policies](https://github.com/myselflove/lendflow-finops-framework/tree/main/policies) · [Cost Audit &amp; Runbook](https://github.com/myselflove/lendflow-finops-framework/tree/main/docs) |
+
+---
+
+## Experience &amp; Credentials
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>ZeTheta Algorithms Pvt. Ltd.</h3>
+<p><strong>DevOps &amp; Cloud Engineer Intern</strong> · <em>01 Aug 2026 – 01 Oct 2026</em></p>
+<p>Awarded Certificate of Internship in recognition of successfully completing DevOps &amp; Cloud Engineer internship work-like experience with ZeTheta Algorithms Private Limited.</p>
+<p><img src="https://img.shields.io/badge/Internship-Verified-059669?style=flat-square" alt="ZeTheta Verified"/></p>
+</td>
+<td width="50%" valign="top">
+<h3>IBM SkillsBuild &times; CSRBOX</h3>
+<p><strong>Cloud Computing Summer Intern</strong> · <em>25 Jun 2024 – 05 Aug 2024 (6 Weeks)</em></p>
+<p>Completed the 6-week IBM SkillsBuild Summer Internship Program with CSRBOX on Cloud Computing.</p>
+<p><img src="https://img.shields.io/badge/ID-12HabXUBMv8L__BJ8dkDuaZGYfPgSC1FXW-0A66C2?style=flat-square" alt="IBM SkillsBuild Certificate ID"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>WorldQuant Research (India)</h3>
+<p><strong>Brain Research Consultant (Independent Contractor)</strong> · <em>May 2023 – Jul 2026</em></p>
+<p>3+ years of quantitative research consulting on WorldQuant BRAIN; achieved <strong>Gold Level</strong> in the WorldQuant Challenge and <strong>Genius Expert Level</strong> (Q3 2025).</p>
+<p>
+  <img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level-D97706?style=flat-square" alt="WorldQuant Gold Level"/>
+  <img src="https://img.shields.io/badge/Genius_2025_Q3-Expert_Level-16A34A?style=flat-square" alt="WorldQuant Genius Expert"/>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>Forage</h3>
+<p><strong>Solutions Architecture Job Simulation</strong> · <em>Aug 2026</em></p>
+<p>Completed practical cloud architecture tasks: assessing client requirements, designing scalable cloud solutions, and presenting technical recommendations.</p>
+<p><img src="https://img.shields.io/badge/Verification-6a893c26be4748808e6561c4-2563EB?style=flat-square" alt="Forage Verification Code"/></p>
+</td>
+</tr>
+</table>
 
 ---
 
