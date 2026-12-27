@@ -291,7 +291,7 @@ I document architectural trade-offs, operational runbooks, and verification arti
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=myselflove&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight" height="170" alt="Love Kumar GitHub Stats"/>
+<img src="./assets/github-stats.svg" height="170" alt="Love Kumar GitHub Stats"/>
 <img src="https://streak-stats.demolab.com?user=myselflove&theme=tokyonight&hide_border=true" height="170" alt="Love Kumar GitHub Streak"/>
 
 </div>
@@ -300,7 +300,7 @@ I document architectural trade-offs, operational runbooks, and verification arti
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=myselflove&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" height="165" alt="Top Languages"/>
+<img src="./assets/top-langs.svg" height="165" alt="Top Languages"/>
 
 </div>
 
