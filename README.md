@@ -30,7 +30,7 @@
 
 ## About Me
 
-I'm a **Computer Science engineer** based in **Greater Noida, India**, focused on **DevOps, Cloud, Platform Engineering, and DevSecOps**. Previously a **DevOps &amp; Cloud Engineer Intern at ZeTheta Algorithms**, **Cloud Computing Intern with IBM SkillsBuild &times; CSRBOX**, and **Brain Research Consultant at WorldQuant Research (India)**, I design multi-cloud infrastructure across **AWS (EKS)** and **Microsoft Azure (AKS)** using modular **Terraform**, pull-based **GitOps (Argo CD)**, policy-enforced security gates, and **human-gated AIOps** incident workflows.
+I'm a **Computer Science engineer** based in **Greater Noida, India**, focused on **DevOps, Cloud, Platform Engineering, and DevSecOps**. Previously a **DevOps &amp; Cloud Engineer Intern at ZeTheta Algorithms**, **Cloud Computing Intern with IBM SkillsBuild &times; CSRBOX**, **Software Developer Intern at Samsung SDS**, and **Brain Research Consultant at WorldQuant Research (India)**, I design multi-cloud infrastructure across **AWS (EKS)** and **Microsoft Azure (AKS)** using modular **Terraform**, pull-based **GitOps (Argo CD)**, policy-enforced security gates, and **human-gated AIOps** incident workflows.
 
 Instead of stopping at toy configs, I build end-to-end systems with verifiable operational proof — from **real `OOMKilled` RCA and IAM/HMAC-gated PR remediation** in [SentinelOps](https://github.com/myselflove/sentinelops-platform) and **passwordless OIDC + Kyverno + MCP diagnostics** in [AegisKube](https://github.com/myselflove/AegisKube), to **zero-downtime Istio canary rollbacks** in [NovaPay](https://github.com/myselflove/novapay-zero-downtime-cicd) and **OPA-governed AWS cost reduction** in [LendFlow](https://github.com/myselflove/lendflow-finops-framework).
 
@@ -91,12 +91,13 @@ Progressive Istio canary rollouts, statistical rollback gates, Flyway expand-con
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="30" alt="GitHub Actions" title="GitHub Actions"/>
   <img src="https://skillicons.dev/icons?i=gitlab&theme=dark" height="30" alt="GitLab CI" title="GitLab CI/CD"/>
+  <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" height="30" alt="Jenkins" title="Jenkins"/>
   <img src="https://skillicons.dev/icons?i=git&theme=dark" height="30" alt="Git" title="Git"/>
   <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="30" alt="Linux" title="Linux"/>
   <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="30" alt="Bash" title="Bash"/>
   <img src="https://skillicons.dev/icons?i=maven&theme=dark" height="30" alt="Maven" title="Maven"/>
 </p>
-<p>GitHub Actions Multi-Stage Gates · GitLab CI · OIDC Federation · Docker Buildx · Automated Regression Suites · Shell &amp; IaC Linters</p>
+<p>GitHub Actions Multi-Stage Gates · GitLab CI · Jenkins · OIDC Federation · Docker Buildx · Automated Regression Suites · Shell &amp; IaC Linters</p>
 </td>
 <td valign="top">
 <h3>DevSecOps &amp; Policy-as-Code</h3>
@@ -277,9 +278,16 @@ I document architectural trade-offs, operational runbooks, and verification arti
 </p>
 </td>
 <td width="50%" valign="top">
-<h3>Forage</h3>
-<p><strong>Solutions Architecture Job Simulation</strong> · <em>Aug 2026</em></p>
-<p>Completed practical cloud architecture tasks: assessing client requirements, designing scalable cloud solutions, and presenting technical recommendations.</p>
+<h3>Samsung SDS</h3>
+<p><strong>Software Developer Intern</strong> · <em>Mar 2024 – Jun 2024</em></p>
+<p>Optimized One UI for budget devices (reducing UI lag by 10%) and integrated a polling-based data option into the Samsung feedback app (APK).</p>
+<p><img src="https://img.shields.io/badge/Internship-Completed-0A66C2?style=flat-square" alt="Samsung SDS Internship"/></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>Forage — Solutions Architecture Job Simulation</h3>
+<p><strong>Completed Aug 2026</strong> · Practical cloud architecture tasks: assessing client requirements, designing scalable cloud solutions, and presenting technical recommendations.</p>
 <p><img src="https://img.shields.io/badge/Verification-6a893c26be4748808e6561c4-2563EB?style=flat-square" alt="Forage Verification Code"/></p>
 </td>
 </tr>
